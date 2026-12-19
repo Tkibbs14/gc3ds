@@ -1,6 +1,7 @@
 # Contributing to gc3ds
 
-Thanks for looking. gc3ds is a measurement-driven project: a change is merged when it is **exact** and its effect is
+Thanks for looking. gc3ds is still being worked on as a side project (December 2026), and contributions are more than
+welcome. It is a measurement-driven project: a change is merged when it is **exact** and its effect is
 **measured**. Read `AGENTS.md` first; it holds the rules, the checks and how to measure.
 
 ## What helps most

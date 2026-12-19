@@ -11,6 +11,10 @@ On a New 2DS XL it runs at about **34% of full speed walking in Ordon and ~23.5%
 ~13.3% in the THP movie (24 October 2026). Most of the work so far went into finding out where the time goes and what does and does not
 help on this hardware; that knowledge is written down in `docs/` and is the most useful part of the repository today.
 
+**Project status (December 2026):** gc3ds is still being worked on, but it is a side project, so progress comes in
+bursts (the numbers above are from October). Contributions are more than welcome: pull requests, hardware measurements,
+bug reports and ideas all move it forward. See `CONTRIBUTING.md`.
+
 **Bring your own games.** gc3ds contains no game data, BIOS or firmware, and never will. Use dumps of discs you own.
 
 ## Where the time goes (New 2DS XL, Twilight Princess gameplay in Ordon)
@@ -92,7 +96,8 @@ screenshots), which is how gameplay save states for benchmarks are made; `--pres
 
 ## Contributing
 
-Contributions are welcome and reviewed: see `CONTRIBUTING.md`. A change is merged when it is exact (passes the checks)
+Contributions are more than welcome, and every one is reviewed: see `CONTRIBUTING.md`. gc3ds is a side project, so
+outside help is what moves it fastest. A change is merged when it is exact (passes the checks)
 and its effect is measured.
 
 ## Licence
